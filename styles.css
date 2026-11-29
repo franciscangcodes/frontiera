@@ -1532,6 +1532,7 @@ form {
   flex-direction: column;
   img {
     max-height: 800px;
+    max-width: 800px;
   }
   p {
     font-size: var(--label-font);
