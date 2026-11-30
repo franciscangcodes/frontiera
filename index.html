@@ -34,12 +34,11 @@
   <body>
     <!-- <span class="circle-big"></span> -->
     <header class="fr-header">
-      <div id="navbar" class="fr-container fr-limiter">
+      <div id="navbar" class="fr-container">
         <a class="fr-logo" href="/" aria-label="back to Frontera homepage"
           ><img
-            src="/assets/icons/frontiera-logo-1.svg"
+            src="/assets/icons/frontiera-logo.svg"
             alt="Frontiera Digital Solutions Logo"
-            width="150px"
         /></a>
         <nav class="fr-nav" role="navigation">
           <button
@@ -73,10 +72,13 @@
         <a class="fr-ctaButton" href="./contact.html">Get Started</a>
       </div>
     </header>
-    <main id="main" class="fr-limiter">
+    <main id="main">
       <span class="circle1" aria-hidden="true"></span>
       <span class="circle2" aria-hidden="true"></span>
-      <div class="fr-hero__container">
+      <div class="fr-hero__container fr-limiter">
+        <div class="fr-hero__eyebrow">
+          <p>100% hand-coded websites for MSMEs</p>
+        </div>
         <h1 class="fr-hero__text">
           Bridging the gap between <span>your business</span> and the
           <span>web</span>.
@@ -441,23 +443,24 @@
     </section>
     <footer class="fr-footer">
       <div class="fr-footer__container fr-limiter">
-        <div class="fr-footer__logo fr-logo">
+        <div class="fr-footer__logo">
           <a class="fr-logo" href="/" aria-label="back to Frontera homepage"
             ><img
               src="/assets/icons/frontiera-logo.svg"
               alt="Frontiera Digital Solutions"
-              width="150px"
-              height="150px"
           /></a>
-          <h3>To be visible, you must first deal with the invisible.</h3>
+          <p>To be visible, you must first deal with the invisible.</p>
           <p>
             Creating driven-to-convert websites for businesses, big or small.
             100% hand-coded, not vibe-coded.
           </p>
-          <a href="./contact.html" class="fr-ctaButton">Get Started</a>
+          <a href="./contact.html" class="fr-footer__button fr-ctaButton"
+            >Get Started</a
+          >
         </div>
-        <hr />
+
         <div class="fr-footer__links">
+          <hr />
           <p>Quick Links</p>
           <ul>
             <li><a href="/">Home</a></li>
@@ -473,8 +476,8 @@
             <li><a href="./404.html">SEO and Other Services</a></li>
             <li><a href="./404.html">Blog</a></li>
           </ul>
+          <hr />
         </div>
-        <hr />
         <div class="fr-footer__contact">
           <p>Contact Us</p>
           <ul>
