@@ -19,10 +19,8 @@ window.addEventListener('scroll', function() {
   
   if (window.scrollY > 50) {
     navbar.classList.add('full-width');
-    navbar.classList.remove('fr-limiter');
   } else {
     navbar.classList.remove('full-width');
-    navbar.classList.add('fr-limiter');
   }
 });
 

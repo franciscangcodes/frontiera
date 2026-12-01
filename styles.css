@@ -204,48 +204,39 @@ body {
 }
 
 .fr-header {
+  /* height: 90px; */
+  background-color: var(--background-primary);
+  width: 60%;
+  margin: 0 auto;
   position: fixed;
-  top: 2rem;
+  top: 0;
   left: 50%;
   transform: translateX(-50%);
-  display: flex;
-  justify-content: center;
-  align-items: center;
   z-index: 1000;
-  width: 100%;
-}
-
-#navbar.full-width {
-  left: 0;
-  transform: none;
-  border-radius: 0;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  width: 100%;
-}
-
-.fr-container {
-  display: flex;
-  justify-content: space-evenly;
-  align-items: center;
-  /* min-width: 1140px; */
-  width: 90%;
-  background-color: var(--background-primary);
-  padding: clamp(0.75rem, 2vw, 1.5rem);
-  border-radius: 6px;
-  margin: 0 auto;
-  /* position: relative; */
-  height: auto;
+  margin-top: 1rem;
+  border-radius: 7px 7px 7px 7px;
+  transition: all 0.5s ease-in-out;
   box-shadow:
     0 4px 6px -1px rgb(0 0 0 / 0.1),
     0 10px 15px -3px rgb(0 0 0 / 0.1);
-  transition:
-    top 0.3s,
-    border-radius 0.3s,
-    width 0.3s,
-    max-width 0.3s,
-    background-color 0.3s;
+}
+
+.fr-header__limiter {
+  max-width: 1140px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+}
+
+.full-width {
+  width: 100%;
+  left: 0;
+  transform: translateX(0);
+  margin-top: 0;
+  border-radius: 0 0 0 0;
+  transform-origin: center;
 }
 
 .fr-ctaButton {
@@ -1355,9 +1346,9 @@ body {
 .fr-footer__links {
   text-align: left;
   font-size: var(--text-font);
-  /* margin: 3rem 0; */
+  margin: 1rem 0;
   p {
-    margin: 20px 0 10px 0;
+    margin: 10px 0;
     font-size: --text-font;
     font-weight: bold;
   }
@@ -1402,6 +1393,11 @@ body {
     /* background-color: red; */
     flex-direction: row;
     justify-content: space-evenly;
+  }
+  .fr-footer__links {
+    hr {
+      display: none;
+    }
   }
 }
 
@@ -1673,10 +1669,12 @@ form {
   height: 500px;
   position: relative;
   overflow: hidden;
+
   img {
     max-height: 500px;
     object-fit: cover;
     display: inline-block;
+    transition: all 2s ease;
   }
 }
 
@@ -1716,10 +1714,9 @@ form {
 .fr-service__container {
   display: flex;
   flex-wrap: wrap;
-  margin: 2rem 0;
   border-top: 2px solid var(--color-accent2);
   gap: 1rem;
-  padding: 1rem 2rem;
+  padding: 2rem;
   .fr-service__left {
     align-self: flex-start;
     /* flex-basis: 1 1 400px; */
